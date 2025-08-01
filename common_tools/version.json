@@ -1,0 +1,9 @@
+{
+  "major": 1,
+  "minor": 0,
+  "patch": 1,
+  "file_hashes": {
+    "__init__.py": "15f7af056d205615ea9dd778b290e62b50d73cdfb781ea093f7280942f41cc09",
+    "version_manager.py": "ee7f2db28bda20007ff5db7d40c920a8ef82abdaa94edbfd90b6cc4f2604c7fb"
+  }
+}
